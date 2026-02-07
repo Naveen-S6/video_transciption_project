@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c \"pip show openai-whisper customtkinter pyinstaller 2>&1\")",
+      "Bash(cmd.exe /c \"cd /d \"\"d:\\\\Video Editing - Cladue\\\\video_transciption_project\"\" && pip install -r requirements.txt\")"
+    ]
+  }
+}

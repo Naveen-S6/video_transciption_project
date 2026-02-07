@@ -1,0 +1,4 @@
+openai-whisper
+customtkinter
+imageio-ffmpeg
+pyinstaller
