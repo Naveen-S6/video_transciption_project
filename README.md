@@ -2,7 +2,7 @@
 
 A desktop application that transcribes video files into English SRT subtitle files using OpenAI's Whisper speech recognition model. Supports 20+ source languages with automatic translation to English.
 
-![VideoToSRT Interface](resources/interface.png)
+![VideoToSRT Interface](./resources/interface.png)
 
 ## What It Does
 
@@ -24,28 +24,19 @@ Tamil, Hindi, Telugu, Malayalam, Kannada, Bengali, Marathi, Gujarati, Urdu, Punj
 
 The model is downloaded automatically on first use and cached for future runs.
 
-## Quick Start (Easiest)
+## Prerequisites
 
-Just download and run the pre-built exe — no Python or setup required:
-
-1. Download `VideoToSRT.exe` from the `dist/` folder in this repo
-2. Double-click to launch
-3. Select a video, pick the source language, and click **Transcribe to English SRT**
-
-That's it.
-
-## Developer Setup (Run from Source)
-
-If you want to inspect the code, modify it, or validate what the app does:
-
-### Requirements
-
-- Python 3.8 or higher
+- [Python 3.8+](https://www.python.org/downloads/) (make sure to check "Add Python to PATH" during installation)
 - Windows 10/11
+- Internet connection (only for first-time setup and model download)
 
-### Installation
+## Getting Started
 
-1. Clone or download this project
+1. Clone or download this project:
+   ```
+   git clone <repo-url>
+   cd video_transciption_project
+   ```
 
 2. Install dependencies:
    ```
@@ -57,24 +48,11 @@ If you want to inspect the code, modify it, or validate what the app does:
    python app.py
    ```
 
-FFmpeg is bundled automatically via `imageio-ffmpeg` — no manual install needed.
-
-### Building the EXE Yourself
-
-```
-.\build.bat
-```
-
-Or manually:
-```
-pyinstaller --onefile --windowed --name "VideoToSRT" app.py
-```
-
-The exe will be at `dist/VideoToSRT.exe`.
+FFmpeg is bundled automatically — no manual install needed.
 
 ## Usage
 
-1. Launch the app (exe or `python app.py`)
+1. Launch the app with `python app.py`
 2. Click **Browse** and select a video file (`.mp4`, `.mkv`, `.avi`, `.mov`, `.webm`, `.flv`, `.wmv`, `.m4v`)
 3. Select the **source language** of the audio in the video
 4. Click **Transcribe to English SRT**
@@ -91,7 +69,6 @@ If you select `D:\Videos\interview_tamil.mp4` with source language set to Tamil:
 ```
 video_transciption_project/
   app.py              # Main application
-  build.bat           # Script to build the exe
   requirements.txt    # Python dependencies
   resources/
     interface.png     # App screenshot
